@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title> Question importante à ma fofolle </title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background-color: #ffe6e6;
+      padding-top: 100px;
+    }
+    h1 {
+      color: #d6336c;
+    }
+    button {
+      padding: 15px 30px;
+      margin: 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    #no {
+      background-color: #ccc;
+    }
+  </style>
+</head>
+<body>
+
+<h1>J’ai une question pour toi ma belle (faignante, radine et michto)</h1>
+<p>Est-ce que tu veux passer toute ta vie avec moi meme si je vais jamais t'acheter des sandales HERMES ?</p>
+
+<button id="yes" onclick="yes()">Oui ❤️</button>
+<button id="no" onmouseover="moveNo()">Non 😅</button>
+
+<script>
+function yes() {
+  document.body.innerHTML = "<h1>Je t’aime plus que tout❤️🥰, tu es ma femme</h1><p>Je savais que tu dirais oui 😘</p>";
+}
+
+function moveNo() {
+  const btn = document.getElementById("no");
+  btn.style.position = "absolute";
+  btn.style.top = Math.random() * window.innerHeight + "px";
+  btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+
+</body>
+</html>
